@@ -1,4 +1,4 @@
-# RedTacticalHUD 赤红战术HUD
+# RedTacticalHUD
 This is a module for a tactical mask that is compatible with TACZ and Xero'smap.（But it is not mandatory to have a prerequisite） I completely redesigned the original game UI and made it more tactical in style. In addition, I designed a stamina system that is independent of the in-game satiety assessment to control the duration of players' sprinting, jumping, and other actions (which is naturally adjustable). I also incorporated new kill feedback into it, making the strikes more tactile, and designed special effects with residual health to make the overall experience more realistic. You can switch and change the values of all the above in the options interface I provide.<br/>
 这是一款兼容TACZ和Xero'smap的仿战术面罩的模组（但是并不强制需要前置）。我完全重新设计了原有的游戏UI，并且让它变得更加有战术风格，此外还设计了独立于游戏内饱食度判定的体力系统，来控制玩家的疾跑，跳跃等动作的持续时间（它自然是可关的），我也把新的击杀反馈搬到了里面，让打击变得更有手感，并且设计了残血的特效，使得整体更加逼真。以上种种，你都可以在我提供的选项界面进行开关和数值更改。<br/>
 
