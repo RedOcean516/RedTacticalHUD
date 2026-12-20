@@ -11,4 +11,3 @@ MineBBS：https://www.minebbs.com/resources/redtacticalhud-tacz-hud.19424/ <br/>
 <img width="850" height="441" alt="1" src="https://github.com/user-attachments/assets/01e2c34d-6bfb-4a38-8a4f-add6cc284ab7" />
 <img width="850" height="440" alt="2" src="https://github.com/user-attachments/assets/af0ad280-2a2f-462d-b78d-16eb8c1bfa86" />
 <img width="850" height="445" alt="3" src="https://github.com/user-attachments/assets/7d5ce75f-f43e-4340-a19f-992dfce4089e" />
-
